@@ -1,4 +1,4 @@
-# Amadeus 桌宠
+﻿# Amadeus 桌宠
 
 一个基于 **Python + PySide6** 的透明桌面宠物：无边框、置顶、帧动画驱动，支持点击、拖拽、投喂、对话等互动。
 
@@ -10,8 +10,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `Amadeus.zip` | **独立版**，解压到任意目录，双击 `启动.vbs` 运行（无控制台窗口），不需要安装 Python |
-| `default.zip` | **DSH 插件改造素材包**：生成脚本 + 姿势素材 + 动作清单，需要先安装原版 `dsh-dafeiyu` 插件 |
+| `Amadeus-standalone-win.zip` | **独立版**，解压到任意目录，双击 `启动.vbs` 运行（无控制台窗口），不需要安装 Python |
+| `DSH-petpack.zip` | **DSH 插件改造素材包**：生成脚本 + 姿势素材 + 动作清单，需要先安装原版 `dsh-dafeiyu` 插件 |
 
 > Windows 10 / 11 x64。首次运行如果 SmartScreen 拦截，点「更多信息 → 仍要运行」。
 
